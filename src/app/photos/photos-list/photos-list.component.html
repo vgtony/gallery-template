@@ -1,0 +1,12 @@
+<div class="grid">
+  <app-photo-card
+    *ngFor="let p of photos"
+    [photo]="p"
+    (click)="addToFavorites(p)"
+  >
+  </app-photo-card>
+</div>
+
+<div class="loader" *ngIf="loading">
+  <mat-progress-spinner mode="indeterminate"></mat-progress-spinner>
+</div>

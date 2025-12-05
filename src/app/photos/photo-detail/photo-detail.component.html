@@ -1,0 +1,9 @@
+<div *ngIf="photo" class="detail">
+  <img [src]="photo.url" alt="Favorite photo" />
+</div>
+
+<div class="actions">
+  <button mat-raised-button color="warn" (click)="removeAndBack()">
+    Remove from favorites
+  </button>
+</div>

@@ -1,0 +1,25 @@
+.detail {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 20rem);
+
+  img {
+    max-height: calc(100vh - 15.625rem);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem;
+  padding-bottom: 3rem;
+
+  button {
+    min-width: 12.5rem;
+  }
+}

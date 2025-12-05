@@ -1,0 +1,17 @@
+<mat-toolbar color="primary">
+  <div class="header-container">
+    <div class="button-group">
+      <button
+        mat-button
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Photos
+      </button>
+      <button mat-button routerLink="/favorites" routerLinkActive="active">
+        Favorites
+      </button>
+    </div>
+  </div>
+</mat-toolbar>
