@@ -24,11 +24,15 @@ export class PhotosListComponent implements OnInit {
 
   @HostListener('window:scroll', [])
   onWindowScroll() {
+    if (this.loading) {
+      return;
+    }
+
     const scrollTop = window.scrollY || document.documentElement.scrollTop;
     const scrollHeight = document.documentElement.scrollHeight;
     const clientHeight = window.innerHeight;
 
-    if (!this.loading && scrollTop + clientHeight >= scrollHeight) {
+    if (scrollTop + clientHeight >= scrollHeight) {
       this.loadMore();
     }
   }
